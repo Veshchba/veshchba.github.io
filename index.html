@@ -2,55 +2,115 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#181717">
-  <title>Игры студии Вещба</title>
-  <link rel="icon" href="icon.png">
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; align-items: center; padding: 2rem; background: #181717; color: #f8eedc; font: 1.15rem/1.6 system-ui, sans-serif; }
-    main { width: min(100%, 52rem); margin: auto; }
-    h1 { font-size: clamp(2.1rem, 6vw, 3.8rem); margin: 0 0 1.2rem; line-height: 1.1; }
-    section { border-top: 3px solid #d54838; padding: 1.6rem 0; display: grid; grid-template-columns: 7rem 1fr; gap: 1.5rem; }
-    .brick { border-color: #9cc6a3; }
-    img { width: 100%; height: auto; display: block; border-radius: 20%; }
-    .game-icon { align-self: start; border-radius: 20%; }
-    h2 { font-size: clamp(1.6rem, 5vw, 2.4rem); line-height: 1.1; margin: 0; }
-    p { margin: .65rem 0 1rem; }
-    @media (max-width: 36rem) { body { padding: 1rem; } section { grid-template-columns: 3.75rem minmax(0,1fr); gap: .85rem; } }
-    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
-    a { color: #f8eedc; text-underline-offset: .2em; }
-    .store { padding: .6rem 1rem; background: #a42f26; text-decoration: none; font-weight: 650; }
-    a:focus-visible { outline: 3px solid #ffd585; outline-offset: 4px; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c121a">
+  <title>Ночной обход — игра студии Вещба | RuStore и Google Play</title>
+  <meta name="description" content="Днём меняй шкуры на патроны и батарейки. Ночью бери фонарь и выходи на обход. Продержись десять ночей в игре «Ночной обход».">
+  <link rel="canonical" href="https://veshchba.github.io/">
+  <link rel="icon" href="icon.png" type="image/png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Вещба">
+  <meta property="og:title" content="Ночной обход — десять ночей до рассвета">
+  <meta property="og:description" content="Днём — запасы. Ночью — свет фонаря и тёмный лес. Игра для Android от студии Вещба.">
+  <meta property="og:url" content="https://veshchba.github.io/">
+  <meta property="og:image" content="https://veshchba.github.io/assets/night-obhod-og.jpg">
+  <meta property="og:image:secure_url" content="https://veshchba.github.io/assets/night-obhod-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ночной обход: Петрович с фонарём стоит перед лесным существом">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ночной обход — десять ночей до рассвета">
+  <meta name="twitter:description" content="Отправляйся на ночной обход вместе с Петровичем. Игра для Android.">
+  <meta name="twitter:image" content="https://veshchba.github.io/assets/night-obhod-og.jpg">
+  <link rel="preload" href="assets/night-forest.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/analytics-config.js"></script>
+  <script defer src="assets/analytics.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Игры студии Вещба</h1>
-    <section aria-labelledby="night-title">
-    <img src="icon.png" alt="" width="112" height="112">
-    <div><h2 id="night-title">Ночной обход</h2>
-    <p>Днём Петрович меняет шкуры на патроны и батарейки. Ночью берёт фонарь и выходит на обход. Впереди десять ночей.</p>
-    <nav aria-label="Об игре">
-      <a class="store" href="https://www.rustore.ru/catalog/app/ru.obhod.game">Открыть в RuStore</a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=ru.obhod.game">Открыть в Google Play</a>
-      <a href="https://storage.yandexcloud.net/veshchba/privacy.html">Политика конфиденциальности</a>
-      <a href="/app-ads.txt">Открыть app-ads.txt</a>
-    </nav>
-    </div></section>
-    <section class="brick" aria-labelledby="brick-title">
-      <a class="game-icon" href="/app-ads.txt" aria-label="Brick Pong — открыть app-ads.txt">
-        <img src="brick-pong/icon.svg" width="112" height="112" alt="">
-      </a>
-      <div>
-        <h2 id="brick-title">Brick Pong</h2>
-        <p>Отбивайте мяч, разбивайте блоки рикошетами и соревнуйтесь со своим рекордом в бесконечном режиме.</p>
-        <nav aria-label="Brick Pong">
-          <a href="brick-pong/privacy.html">Политика конфиденциальности</a>
-          <a href="/app-ads.txt">Открыть app-ads.txt</a>
-        </nav>
-      </div>
-    </section>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="Студия Вещба — главная"><span class="brand-mark" aria-hidden="true">В</span><span>ВЕЩБА<span class="brand-sub">ИНДИ-СТУДИЯ</span></span></a>
+      <nav class="menu" aria-label="Навигация по сайту">
+        <a href="#about">Об игре</a>
+        <a href="#games">Наши игры</a>
+      </nav>
+      <a class="header-download" href="#download">Скачать <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="shell">
+      <section class="hero" aria-labelledby="night-title" id="download">
+        <div class="hero-art" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="hero-meta"><img src="icon.png" width="56" height="56" alt=""><span>Игра для Android<br><strong>от студии Вещба</strong></span></div>
+          <h1 id="night-title">НОЧНОЙ<br>ОБХОД<span class="title-dot">.</span></h1>
+          <p class="tagline">Десять ночей. Один фонарь.</p>
+          <p class="hero-description">Днём Петрович меняет шкуры на патроны и батарейки. Ночью берёт фонарь и выходит на обход. Сможешь продержаться до рассвета?</p>
+          <div class="store-row" aria-label="Скачать Ночной обход">
+            <a class="store-button primary" href="https://www.rustore.ru/catalog/app/ru.obhod.game" target="_blank" rel="noopener noreferrer" data-store="rustore" data-placement="hero">
+              <span><small>Скачать в</small><strong>RuStore</strong></span><span aria-hidden="true" class="arrow"></span>
+            </a>
+            <a class="store-button secondary" href="https://play.google.com/store/apps/details?id=ru.obhod.game" target="_blank" rel="noopener noreferrer" data-store="google_play" data-placement="hero">
+              <span><small>Открыть в</small><strong>Google Play</strong></span><span aria-hidden="true" class="arrow"></span>
+            </a>
+          </div>
+        </div>
+        <span class="art-caption">Промо-арт</span>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-heading">
+          <p class="section-label"><span></span> О ночном обходе</p>
+          <h2 id="about-title">Пока лес не спит.</h2>
+          <p>Подготовься к ночи и не оставляй фонарь без батареек.</p>
+        </div>
+        <div class="phase-grid">
+          <article class="phase phase-day">
+            <div class="phase-icon" aria-hidden="true">☀</div>
+            <div><h3>Днём — запасы</h3><p>Меняй шкуры на патроны и батарейки перед следующим обходом.</p></div>
+          </article>
+          <article class="phase phase-night">
+            <div class="phase-icon" aria-hidden="true">☾</div>
+            <div><h3>Ночью — обход</h3><p>Бери фонарь и отправляйся в темноту. Впереди десять ночей.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="repeat-download" aria-label="Скачать игру">
+        <div><h2>Готов к ночному обходу?</h2><p>Выбери удобный магазин приложений.</p></div>
+        <div class="store-row">
+          <a class="store-button primary" href="https://www.rustore.ru/catalog/app/ru.obhod.game" target="_blank" rel="noopener noreferrer" data-store="rustore" data-placement="bottom"><span><small>Скачать в</small><strong>RuStore</strong></span><span class="arrow" aria-hidden="true"></span></a>
+          <a class="store-button secondary" href="https://play.google.com/store/apps/details?id=ru.obhod.game" target="_blank" rel="noopener noreferrer" data-store="google_play" data-placement="bottom"><span><small>Открыть в</small><strong>Google Play</strong></span><span class="arrow" aria-hidden="true"></span></a>
+        </div>
+      </section>
+      <section class="other-games" id="games" aria-labelledby="other-title">
+        <p class="section-label"><span></span> Другие игры студии</p>
+        <div class="brick-card">
+          <img src="brick-pong/icon.svg" width="76" height="76" alt="">
+          <div class="brick-info"><h2 id="other-title">Brick Pong</h2><p>Отбивайте мяч, разбивайте блоки рикошетами и соревнуйтесь со своим рекордом в бесконечном режиме.</p></div>
+          <div class="brick-links"><a href="brick-pong/privacy.html" class="brick-policy">Политика конфиденциальности</a><a href="app-ads.txt" class="brick-policy">app-ads.txt</a></div>
+        </div>
+      </section>
+    </div>
   </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">В</span><span>ВЕЩБА</span></a>
+      <nav aria-label="Документы сайта">
+        <a href="https://storage.yandexcloud.net/veshchba/privacy.html">Политика «Ночного обхода»</a>
+        <a href="brick-pong/privacy.html">Политика Brick Pong</a>
+        <a href="app-ads.txt">app-ads.txt</a>
+        <button type="button" class="text-button" id="analytics-settings" hidden>Настройки аналитики</button>
+      </nav>
+    </div>
+  </footer>
+  <aside class="consent" id="analytics-consent" aria-label="Настройки веб-аналитики" hidden>
+    <div><strong>Веб-аналитика</strong><p>Разрешить Яндекс Метрике измерять посещения и переходы в магазины? Выбор можно изменить внизу страницы.</p></div>
+    <div class="consent-actions"><button type="button" id="analytics-decline">Не разрешать</button><button type="button" id="analytics-accept">Разрешить</button></div>
+  </aside>
 </body>
 </html>
