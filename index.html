@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0c121a">
-  <title>Игры студии Вещба — Ночной обход и Brick Pong</title>
+  <title>Игры студии Вещба — Ночной обход, Brick Pong и DON’T FALL</title>
   <meta name="description" content="Днём меняй шкуры на патроны и батарейки. Ночью бери фонарь и выходи на обход. Продержись десять ночей в игре «Ночной обход».">
   <link rel="canonical" href="https://veshchba.github.io/">
   <link rel="icon" href="icon.png" type="image/png">
@@ -26,6 +26,7 @@
   <meta name="twitter:image" content="https://veshchba.github.io/assets/night-obhod-og.jpg">
   <link rel="preload" href="assets/night-forest.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="assets/style-v4.css">
+  <link rel="stylesheet" href="dont-fall/card.css">
   <script defer src="assets/analytics-config.js"></script>
   <script defer src="assets/analytics.js"></script>
 </head>
@@ -37,6 +38,7 @@
       <nav class="menu" aria-label="Навигация по сайту">
         <a href="#download">Ночной обход</a>
         <a href="#games">Brick Pong</a>
+        <a href="#dont-fall">DON’T FALL</a>
       </nav>
       <a class="header-download" href="#download">Скачать <span aria-hidden="true">↓</span></a>
     </div>
@@ -132,6 +134,38 @@
       </section>
         </div>
       </details>
+      </div>
+      <div class="game-card fall-card">
+        <section class="hero fall-hero" id="dont-fall" aria-labelledby="fall-title">
+          <div class="fall-art" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="hero-meta"><img src="dont-fall/icon.svg" loading="lazy" width="56" height="56" alt=""><span>Игра для Android<br><strong>от студии Вещба</strong></span></div>
+            <h2 id="fall-title" class="brick-title">DON’T<br>FALL<span class="title-dot">.</span></h2>
+            <p class="tagline">Десять секунд до обвала.</p>
+            <p class="hero-description">Острова движутся из стороны в сторону. Дождись, когда следующий окажется прямо перед тобой, и коснись экрана, чтобы прыгнуть.</p>
+            <div class="store-row" role="group" aria-label="DON’T FALL — скоро в магазинах">
+            <button type="button" class="store-button coming-soon" disabled><span><small>Скоро</small><strong>RuStore</strong></span><span class="soon-indicator" aria-hidden="true"></span></button>
+            <button type="button" class="store-button coming-soon" disabled><span><small>Скоро</small><strong>Google Play</strong></span><span class="soon-indicator" aria-hidden="true"></span></button>
+            </div>
+          </div>
+          <span class="art-caption">Промо-арт</span>
+        </section>
+        <details class="game-details fall-details">
+          <summary class="game-details-toggle" aria-label="Об игре — DON’T FALL"><span class="details-pill">Об игре <span class="details-chevron" aria-hidden="true"></span></span></summary>
+          <div class="details-body">
+            <section class="about" aria-labelledby="fall-about-title">
+              <div class="about-heading">
+                <p class="section-label"><span></span> О DON’T FALL</p>
+                <h2 id="fall-about-title">Прыгай в центр.</h2>
+                <p>На краю острова можно удержаться, но монета достанется только за точное приземление.</p>
+              </div>
+              <div class="phase-grid">
+                <article class="phase"><div class="brick-feature-icon feature-infinity" aria-hidden="true">+1</div><div><h3>Ставь рекорды</h3><p>Каждый прыжок на новый остров приносит очко. Дальше острова становятся уже и движутся быстрее.</p></div></article>
+                <article class="phase"><div class="brick-feature-icon feature-infinity" aria-hidden="true">◆</div><div><h3>Собирай монеты</h3><p>Выбирай из 11 скинов и четырёх миров. Прыгай котом по ледяным островам или отправь робота в космос.</p></div></article>
+              </div>
+            </section>
+          </div>
+        </details>
       </div>
     </div>
   </main>

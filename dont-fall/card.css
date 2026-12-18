@@ -1,0 +1,39 @@
+.fall-hero {
+  margin-top:42px; background:#1c1535; border-color:#564879;
+}
+.fall-art {
+  position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg,#18132ffa 0%,#191131d9 31%,#1d15353b 55%,transparent 73%),
+    url("hero.webp") 68% center/cover no-repeat;
+}
+.fall-hero .hero-content { position:relative; z-index:1; }
+.fall-hero .hero-meta { color:#e4dcfa; }
+.fall-hero .hero-meta img { border-color:#c49fff88; }
+.fall-hero .brick-title { letter-spacing:-.035em; text-shadow:0 6px 30px #130a2aab; }
+.fall-card .tagline,.fall-card .title-dot,.fall-card .section-label { color:#ffda74; }
+.fall-card .section-label span { background:#ffda74; }
+.fall-card .coming-soon { background:#2b2049; border-color:#77689b; color:#f8f0ff; }
+.fall-card .coming-soon small { color:#ffe09a; }
+.fall-details { --detail-border:#564879; --detail-accent:#ffda74; --detail-bg:#1c1535; --detail-pill:#30264b; }
+.fall-details .phase { background:linear-gradient(145deg,#282042,#19162d); border-color:#514571; }
+.fall-details .brick-feature-icon { font-size:26px; }
+@media (min-width:741px) and (max-width:970px) {
+  .menu { gap:16px; }
+  .fall-hero .hero-content { width:52%; padding-left:28px; }
+  .fall-art { background-position:61% center; }
+}
+@media (max-width:740px) {
+  .fall-hero { margin-top:30px; }
+  .fall-art {
+    inset:0 0 auto; height:374px;
+    background:linear-gradient(0deg,#1c1535 0%,#1c1535f5 15%,#1c153540 38%,transparent 52%),
+      url("hero.webp") 76% 34%/cover no-repeat;
+  }
+  .fall-hero .hero-content { padding-top:257px; }
+  .menu { gap:clamp(10px,4vw,20px); flex-wrap:wrap; }
+}
+@media (max-width:360px) {
+  .menu { font-size:12px; }
+  .fall-hero .hero-content { padding-top:242px; }
+  .fall-hero .soon-indicator { display:none; }
+}
