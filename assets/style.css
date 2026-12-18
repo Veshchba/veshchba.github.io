@@ -239,3 +239,55 @@ h1,h2,h3,p { margin:0; }
   .brick-title { font-size:43px; }
   .brick-hero .hero-content { padding-top:220px; }
 }
+
+/* Compact game-card disclosures. Native details/summary works without JavaScript. */
+main > .shell { padding-bottom:40px; }
+.game-card > .hero { border-bottom-left-radius:0; border-bottom-right-radius:0; }
+.game-details { --detail-border:#35404b; --detail-accent:#f5bc6b; --detail-bg:#14202b; }
+.brick-details { --detail-border:#335548; --detail-accent:#b8e3b0; --detail-bg:#122d25; }
+.game-details-toggle {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:44px;
+  padding:10px 24px;
+  border:1px solid var(--detail-border);
+  border-top:0;
+  border-radius:0 0 13px 13px;
+  background:var(--detail-bg);
+  color:var(--detail-accent);
+  font-size:14px;
+  font-weight:650;
+  line-height:1.35;
+  cursor:pointer;
+  list-style:none;
+  transition:background .18s ease, color .18s ease;
+}
+.game-details-toggle::-webkit-details-marker { display:none; }
+.game-details-toggle::marker { content:""; }
+.game-details-toggle:hover { background:color-mix(in srgb,var(--detail-bg),var(--detail-accent) 9%); }
+.game-details-toggle:focus-visible { outline:3px solid var(--detail-accent); outline-offset:3px; }
+.details-chevron {
+  display:block;
+  width:9px;
+  height:9px;
+  margin-top:-4px;
+  border-right:1.8px solid currentColor;
+  border-bottom:1.8px solid currentColor;
+  transform:rotate(45deg);
+  transition:transform .18s ease;
+  flex:none;
+}
+.details-open-label { display:none; }
+.game-details[open] > .game-details-toggle .details-open-label { display:inline; }
+.game-details[open] > .game-details-toggle .details-closed-label { display:none; }
+.game-details[open] > .game-details-toggle .details-chevron { transform:rotate(225deg); margin-top:4px; }
+.game-details > .details-body { padding:8px 0 0; }
+.game-details .about { padding:32px 0 28px; }
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+@media (max-width:740px) {
+  main > .shell { padding-bottom:30px; }
+  .game-details-toggle { border-radius:0 0 10px 10px; min-height:46px; }
+  .game-details .about { padding:24px 0 24px; }
+}
