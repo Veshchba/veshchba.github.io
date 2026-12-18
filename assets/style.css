@@ -68,15 +68,6 @@ h1,h2,h3,p { margin:0; }
 .repeat-download { display:flex; align-items:center; justify-content:space-between; gap:25px; padding:28px 30px; border:1px solid #564731; border-radius:10px; background:linear-gradient(120deg,#241e17,#151d26 70%); }
 .repeat-download h2 { font:700 clamp(24px,2.5vw,32px)/1.15 Georgia,serif; letter-spacing:-.03em; margin-bottom:7px; }
 .repeat-download p { color:#b8c0c8; font-size:14px; }
-.other-games { padding:55px 0 45px; scroll-margin-top:20px; }
-.brick-card { display:flex; align-items:center; gap:19px; padding:21px 24px; border:1px solid var(--line); border-radius:9px; background:#101922; }
-.brick-card img { flex:none; border-radius:15px; }
-.brick-info { flex:1; min-width:0; }
-.brick-info h2 { font-size:21px; margin-bottom:5px; }
-.brick-info p { color:var(--muted); font-size:14px; max-width:620px; }
-.brick-links { display:flex; flex-direction:column; gap:6px; align-items:flex-start; }
-.brick-policy { font-size:12px; color:#b6d4bb; text-underline-offset:4px; text-decoration:underline; }
-.brick-policy:hover { color:#e1f4e3; }
 .footer { border-top:1px solid #232c35; padding:26px 0 34px; }
 .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:25px; }
 .footer-brand .brand-mark { width:29px;height:29px;font-size:20px; }
@@ -124,12 +115,6 @@ h1,h2,h3,p { margin:0; }
   .phase h3 { font-size:15px; }
   .phase p { font-size:12px; }
   .repeat-download { flex-direction:column; align-items:stretch; padding:22px; gap:19px; }
-  .other-games { padding:40px 0; }
-  .brick-card { display:grid; grid-template-columns:60px 1fr; gap:12px 15px; padding:16px; }
-  .brick-card img { width:60px;height:60px;align-self:start; }
-  .brick-info h2 { font-size:19px; }
-  .brick-info p { font-size:13px; }
-  .brick-links { grid-column:2; justify-self:start; }
   .footer-inner { flex-direction:column; align-items:flex-start; gap:20px; }
   .footer nav { gap:11px 20px; }
   .consent { align-items:stretch; flex-direction:column; }
@@ -145,3 +130,112 @@ h1,h2,h3,p { margin:0; }
   .phase { min-height:0; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior:auto !important; transition:none !important; } }
+
+/* Brick Pong: the same full-size game-card layout, in the game's original palette. */
+.brick-hero {
+  --brick-green:#b8e3b0;
+  --brick-muted:#9dc6b4;
+  margin-top:42px;
+  background:#0b211c;
+  border-color:#335548;
+}
+.brick-hero .hero-content { position:relative; z-index:1; }
+.brick-hero .hero-meta { color:#bcd2c2; }
+.brick-hero .hero-meta img { border-color:#9cc6a355; }
+.brick-title {
+  color:#fff0d0;
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:clamp(64px,6.1vw,94px);
+  font-weight:950;
+  letter-spacing:-.07em;
+  line-height:.90;
+  margin:34px 0 23px;
+  text-shadow:0 6px 30px #05150fbb;
+}
+.brick-hero .title-dot, .brick-hero .tagline { color:var(--brick-green); }
+.brick-art {
+  position:absolute; inset:0; z-index:-1; overflow:hidden;
+  background:
+    linear-gradient(90deg, #0b211c 0%, #0b211ce8 34%, #0b211c33 72%, #0b211c00 100%),
+    radial-gradient(ellipse at 78% 45%, #386d56 0%, #174234 30%, #0b211c 70%);
+}
+.brick-art::before {
+  content:""; position:absolute; inset:0 0 0 38%;
+  background: repeating-linear-gradient(90deg, #9cc6a31c 0 1px, transparent 1px 48px),
+              repeating-linear-gradient(0deg, #9cc6a31c 0 1px, transparent 1px 48px);
+  opacity:.45; transform:perspective(800px) rotateY(-12deg) rotateZ(-8deg) scale(1.15);
+  mask-image:radial-gradient(ellipse at center,#000 20%,transparent 77%);
+}
+.brick-board {
+  width:47%; aspect-ratio:1.28; position:absolute; right:4.7%; top:13%;
+  transform:perspective(1000px) rotateY(-12deg) rotateZ(-8deg);
+}
+.brick-blocks {
+  position:absolute; inset:4% 1% auto 5%; display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr)); gap:clamp(5px,.85vw,12px);
+}
+.brick-blocks i {
+  display:block; aspect-ratio:2.5;
+  background:linear-gradient(170deg,#f3d9a1,#c99856);
+  border:1px solid #fff0c8b3; border-radius:5px;
+  box-shadow:inset 0 -5px 0 #69482d55,0 5px 0 #6a482b,0 13px 15px #071a1360;
+}
+.brick-blocks i:nth-child(3n),.brick-blocks i:nth-child(4n) {
+  background:linear-gradient(170deg,#b8e3b0,#76a17b);
+  border-color:#dcf4d0a6; box-shadow:inset 0 -5px 0 #30503c66,0 5px 0 #41694d,0 13px 15px #071a1360;
+}
+.brick-blocks i:nth-child(5n+2),.brick-blocks i:nth-child(7n) {
+  background:linear-gradient(170deg,#fb9975,#e35f49);
+  border-color:#ffd0aab3; box-shadow:inset 0 -5px 0 #8e3d3055,0 5px 0 #9c3e30,0 13px 15px #071a1360;
+}
+.brick-blocks i:nth-child(7),.brick-blocks i:nth-child(13) { visibility:hidden; }
+.brick-trajectory {
+  position:absolute; transform-origin:left center;
+  height:0; border-top:2px dashed #caefd3a3;
+  filter:drop-shadow(0 0 6px #b8e3b055);
+}
+.trajectory-one { width:42%; top:77%; left:23%; transform:rotate(-51deg); }
+.trajectory-two { width:33%; top:39%; left:50%; transform:rotate(24deg); opacity:.5; }
+.brick-ball {
+  position:absolute; left:48%; top:36%; width:7.8%; aspect-ratio:1;
+  border-radius:50%; background:radial-gradient(circle at 30% 28%,#fff,#fff0d0 54%,#b4d7ae);
+  box-shadow:0 0 28px #d9ffbba0,0 20px 34px #060e0bb0;
+}
+.brick-paddle {
+  position:absolute; left:8%; top:77%; width:34%; height:5.8%;
+  border-radius:6px; background:linear-gradient(#fff5d8,#dcc6a0);
+  border:1px solid #fff7de; box-shadow:0 6px 0 #a88d66,0 0 24px #d8cbb564,0 18px 22px #06120d;
+}
+.coming-soon {
+  background:#192c26; border-color:#688479; color:#d4ded7;
+  text-align:left; opacity:1; cursor:not-allowed; box-shadow:none;
+}
+.coming-soon small { color:#b8d5be; text-transform:uppercase; letter-spacing:.08em; opacity:1; }
+.coming-soon:hover { transform:none; }
+.soon-indicator { display:block; width:8px; height:8px; border:1px solid #a1c8b0; border-radius:50%; flex:none; }
+.brick-about .section-label { color:#b8e3b0; }
+.brick-about .section-label span { background:#b8e3b0; }
+.brick-about .phase { background:linear-gradient(145deg,#19312a,#111d1d); border-color:#315247; }
+.brick-feature-icon { display:flex; align-items:center; gap:4px; height:28px; color:#b8e3b0; margin-bottom:16px; }
+.feature-blocks i { width:16px; height:9px; border-radius:2px; background:#b8e3b0; }
+.feature-blocks i:nth-child(2) { background:#f3d9a1; }
+.feature-blocks i:nth-child(3) { background:#fb9975; }
+.feature-infinity { font-size:34px; font-weight:600; line-height:1; }
+@media (max-width:1050px) {
+  .brick-title { font-size:clamp(64px,7vw,85px); }
+  .brick-board { width:45%; right:3.5%; top:21%; }
+}
+@media (max-width:740px) {
+  .header-inner { flex-wrap:wrap; padding:10px 0 0; gap:8px; }
+  .menu { display:flex; order:3; width:100%; gap:20px; font-size:13px; padding:5px 0 10px; }
+  .brick-hero { margin-top:30px; }
+  .brick-art { height:330px; inset:0 0 auto; background:linear-gradient(0deg,#0b211c,transparent 58%),radial-gradient(ellipse at 60% 20%,#3a6e54,#164234 50%,#0b211c 92%); }
+  .brick-art::before { inset:0; }
+  .brick-board { width:min(80%,435px); top:6%; right:10%; }
+  .brick-hero .hero-content { padding-top:244px; }
+  .brick-title { font-size:clamp(47px,9vw,67px); margin:23px 0 16px; }
+}
+@media (max-width:360px) {
+  .brick-title { font-size:43px; }
+  .brick-hero .hero-content { padding-top:220px; }
+}
