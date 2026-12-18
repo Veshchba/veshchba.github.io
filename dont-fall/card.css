@@ -17,6 +17,15 @@
 .fall-details { --detail-border:#564879; --detail-accent:#ffda74; --detail-bg:#1c1535; --detail-pill:#30264b; }
 .fall-details .phase { background:linear-gradient(145deg,#282042,#19162d); border-color:#514571; }
 .fall-details .brick-feature-icon { font-size:26px; }
+.fall-repeat-download {
+  border-color:var(--detail-border);
+  background:linear-gradient(120deg,#30264b,#19162d 70%);
+}
+@media (max-width:380px) {
+  .fall-repeat-download .soon-indicator { display:none; }
+  .fall-repeat-download .store-button { padding-inline:8px; gap:4px; }
+  .fall-repeat-download .store-button strong { font-size:15px; }
+}
 @media (min-width:741px) and (max-width:970px) {
   .menu { gap:16px; }
   .fall-hero .hero-content { width:52%; padding-left:28px; }
