@@ -238,3 +238,12 @@ main > .shell { padding-bottom:40px; }
   .game-details-toggle { border-radius:0 0 10px 10px; min-height:50px; }
   .game-details .about { padding:24px 0 24px; }
 }
+
+/* Keep each policy visible even when the game description is collapsed. */
+.hero-content .game-privacy {
+  display:inline-flex; align-items:center; max-width:100%; min-height:44px;
+  margin:4px 0 -12px; color:#d5d9e3; font-size:13px; line-height:1.4;
+  text-decoration:underline; text-underline-offset:4px;
+  text-decoration-color:currentColor; text-shadow:0 1px 5px #080810;
+}
+.hero-content .game-privacy:hover, .hero-content .game-privacy:focus-visible { color:#fff1b7; }
