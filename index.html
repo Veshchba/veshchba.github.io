@@ -25,7 +25,7 @@
   <meta name="twitter:description" content="Отправляйся на ночной обход вместе с Петровичем. Игра для Android.">
   <meta name="twitter:image" content="https://veshchba.github.io/assets/night-obhod-og.jpg">
   <link rel="preload" href="assets/night-forest.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style-v4.css">
   <script defer src="assets/analytics-config.js"></script>
   <script defer src="assets/analytics.js"></script>
 </head>
@@ -64,7 +64,7 @@
       </section>
 
       <details class="game-details night-details">
-        <summary class="game-details-toggle"><span class="details-closed-label">Подробнее об игре</span><span class="details-open-label">Свернуть описание</span><span class="sr-only"> — Ночной обход</span><span class="details-chevron" aria-hidden="true"></span></summary>
+        <summary class="game-details-toggle" aria-label="Об игре — Ночной обход"><span class="details-pill">Об игре <span class="details-chevron" aria-hidden="true"></span></span></summary>
         <div class="details-body">
       <section class="about" id="about" aria-labelledby="about-title">
         <div class="about-heading">
@@ -96,21 +96,9 @@
       </div>
       <div class="game-card brick-card-wrap">
       <section class="hero brick-hero" id="games" aria-labelledby="brick-title">
-        <div class="brick-art" aria-hidden="true">
-          <div class="brick-board">
-            <div class="brick-blocks">
-              <i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i>
-            </div>
-            <div class="brick-trajectory trajectory-one"></div>
-            <div class="brick-trajectory trajectory-two"></div>
-            <div class="brick-ball"></div>
-            <div class="brick-paddle"></div>
-          </div>
-        </div>
+        <div class="brick-art" aria-hidden="true"></div>
         <div class="hero-content">
-          <div class="hero-meta"><img src="brick-pong/icon.svg" width="56" height="56" alt=""><span>Игра для Android<br><strong>от студии Вещба</strong></span></div>
+          <div class="hero-meta"><img src="brick-pong/icon-v1.2.png" loading="lazy" width="56" height="56" alt=""><span>Игра для Android<br><strong>от студии Вещба</strong></span></div>
           <h2 id="brick-title" class="brick-title">BRICK<br>PONG<span class="title-dot">.</span></h2>
           <p class="tagline">Один мяч. Бесконечный вызов.</p>
           <p class="hero-description">Отбивай мяч, разбивай блоки рикошетами и соревнуйся со своим рекордом в бесконечном режиме.</p>
@@ -122,17 +110,24 @@
         <span class="art-caption">Промо-арт</span>
       </section>
       <details class="game-details brick-details">
-        <summary class="game-details-toggle"><span class="details-closed-label">Подробнее об игре</span><span class="details-open-label">Свернуть описание</span><span class="sr-only"> — Brick Pong</span><span class="details-chevron" aria-hidden="true"></span></summary>
+        <summary class="game-details-toggle" aria-label="Об игре — Brick Pong"><span class="details-pill">Об игре <span class="details-chevron" aria-hidden="true"></span></span></summary>
         <div class="details-body">
       <section class="about brick-about" aria-labelledby="brick-about-title">
         <div class="about-heading">
           <p class="section-label"><span></span> О Brick Pong</p>
-          <h2 id="brick-about-title">Каждый отскок имеет значение.</h2>
+          <h2 id="brick-about-title">Каждый отскок важен.</h2>
           <p>Разбивай блоки и улучшай свой результат.</p>
         </div>
         <div class="phase-grid">
           <article class="phase brick-phase"><div class="brick-feature-icon feature-blocks" aria-hidden="true"><i></i><i></i><i></i></div><div><h3>Разбивай блоки</h3><p>Используй рикошеты мяча, чтобы очищать игровое поле.</p></div></article>
           <article class="phase brick-phase"><div class="brick-feature-icon feature-infinity" aria-hidden="true">∞</div><div><h3>Бей рекорды</h3><p>Проверь свою реакцию в бесконечном режиме.</p></div></article>
+        </div>
+      </section>
+      <section class="repeat-download brick-repeat-download" aria-label="Brick Pong — скоро в магазинах">
+        <div><h2>Готов к Brick Pong?</h2><p>Скоро в магазинах приложений.</p></div>
+        <div class="store-row">
+          <button type="button" class="store-button coming-soon" disabled><span><small>Скоро</small><strong>RuStore</strong></span><span class="soon-indicator" aria-hidden="true"></span></button>
+          <button type="button" class="store-button coming-soon" disabled><span><small>Скоро</small><strong>Google Play</strong></span><span class="soon-indicator" aria-hidden="true"></span></button>
         </div>
       </section>
         </div>
